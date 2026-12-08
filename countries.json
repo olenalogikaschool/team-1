@@ -1,0 +1,406 @@
+[
+  {
+    "name": "Україна",
+    "capital": "Київ",
+    "flag": "https://flagcdn.com/w640/ua.png",
+    "description": "Україна — найбільша за площею країна, повністю розташована в Європі. Відома родючими чорноземами, козацькою спадщиною та багатою культурою.",
+    "population": 37860000,
+    "currency": "UAH",
+    "languages": [
+      "українська"
+    ],
+    "neighbors": [
+      "Польща"
+    ]
+  },
+  {
+    "name": "Франція",
+    "capital": "Париж",
+    "flag": "https://flagcdn.com/w640/fr.png",
+    "description": "Франція — країна мистецтва, моди та вишуканої кухні. Тут розташовані Ейфелева вежа й Лувр.",
+    "population": 68600000,
+    "currency": "EUR",
+    "languages": [
+      "французька"
+    ],
+    "neighbors": [
+      "Німеччина",
+      "Італія",
+      "Іспанія"
+    ]
+  },
+  {
+    "name": "Німеччина",
+    "capital": "Берлін",
+    "flag": "https://flagcdn.com/w640/de.png",
+    "description": "Німеччина відома інженерією, автомобілебудуванням, історичними містами та сучасною культурою.",
+    "population": 83600000,
+    "currency": "EUR",
+    "languages": [
+      "німецька"
+    ],
+    "neighbors": [
+      "Франція",
+      "Польща"
+    ]
+  },
+  {
+    "name": "Італія",
+    "capital": "Рим",
+    "flag": "https://flagcdn.com/w640/it.png",
+    "description": "Італія — батьківщина Ренесансу, піци та численних пам’яток античності.",
+    "population": 58900000,
+    "currency": "EUR",
+    "languages": [
+      "італійська"
+    ],
+    "neighbors": [
+      "Франція"
+    ]
+  },
+  {
+    "name": "Іспанія",
+    "capital": "Мадрид",
+    "flag": "https://flagcdn.com/w640/es.png",
+    "description": "Іспанія відома фламенко, сонячними узбережжями та архітектурою Антоніо Гауді.",
+    "population": 48600000,
+    "currency": "EUR",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": [
+      "Франція"
+    ]
+  },
+  {
+    "name": "Польща",
+    "capital": "Варшава",
+    "flag": "https://flagcdn.com/w640/pl.png",
+    "description": "Польща — сусід України з багатою середньовічною спадщиною та численними історичними містами.",
+    "population": 36600000,
+    "currency": "PLN",
+    "languages": [
+      "польська"
+    ],
+    "neighbors": [
+      "Німеччина",
+      "Україна"
+    ]
+  },
+  {
+    "name": "Японія",
+    "capital": "Токіо",
+    "flag": "https://flagcdn.com/w640/jp.png",
+    "description": "Японія поєднує передові технології, традиційну культуру, сакуру та острови Тихого океану.",
+    "population": 123800000,
+    "currency": "JPY",
+    "languages": [
+      "японська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Китай",
+    "capital": "Пекін",
+    "flag": "https://flagcdn.com/w640/cn.png",
+    "description": "Китай має давню історію, різноманітні ландшафти та є однією з найбільших країн світу за населенням.",
+    "population": 1408000000,
+    "currency": "CNY",
+    "languages": [
+      "китайська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Індія",
+    "capital": "Нью-Делі",
+    "flag": "https://flagcdn.com/w640/in.png",
+    "description": "Індія — країна культурного розмаїття, спецій, фестивалів і давніх цивілізацій.",
+    "population": 1450000000,
+    "currency": "INR",
+    "languages": [
+      "гінді",
+      "англійська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Південна Корея",
+    "capital": "Сеул",
+    "flag": "https://flagcdn.com/w640/kr.png",
+    "description": "Південна Корея відома K-pop, технологіями, кінематографом і сучасною міською культурою.",
+    "population": 51700000,
+    "currency": "KRW",
+    "languages": [
+      "корейська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Туреччина",
+    "capital": "Анкара",
+    "flag": "https://flagcdn.com/w640/tr.png",
+    "description": "Туреччина розташована на перетині Європи й Азії та має спадщину багатьох цивілізацій.",
+    "population": 85700000,
+    "currency": "TRY",
+    "languages": [
+      "турецька"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Єгипет",
+    "capital": "Каїр",
+    "flag": "https://flagcdn.com/w640/eg.png",
+    "description": "Єгипет відомий пірамідами, фараонами та давньою цивілізацією долини Нілу.",
+    "population": 116500000,
+    "currency": "EGP",
+    "languages": [
+      "арабська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Нігерія",
+    "capital": "Абуджа",
+    "flag": "https://flagcdn.com/w640/ng.png",
+    "description": "Нігерія — найнаселеніша країна Африки, відома культурним розмаїттям і кіноіндустрією Ноллівуд.",
+    "population": 232700000,
+    "currency": "NGN",
+    "languages": [
+      "англійська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "ПАР",
+    "capital": "Преторія",
+    "flag": "https://flagcdn.com/w640/za.png",
+    "description": "Південно-Африканська Республіка відома природними заповідниками, сафарі та трьома столицями.",
+    "population": 64000000,
+    "currency": "ZAR",
+    "languages": [
+      "африкаанс",
+      "англійська",
+      "зулу",
+      "коса",
+      "сото та інші"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Марокко",
+    "capital": "Рабат",
+    "flag": "https://flagcdn.com/w640/ma.png",
+    "description": "Марокко поєднує Атлантичне узбережжя, пустелю Сахара, Атлаські гори та старовинні медини.",
+    "population": 38100000,
+    "currency": "MAD",
+    "languages": [
+      "арабська",
+      "амазигська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Кенія",
+    "capital": "Найробі",
+    "flag": "https://flagcdn.com/w640/ke.png",
+    "description": "Кенія відома національними парками, сафарі, великою міграцією тварин і бігунськими традиціями.",
+    "population": 56400000,
+    "currency": "KES",
+    "languages": [
+      "суахілі",
+      "англійська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "США",
+    "capital": "Вашингтон",
+    "flag": "https://flagcdn.com/w640/us.png",
+    "description": "США — федеративна держава з 50 штатами, великими містами та різноманітними природними ландшафтами.",
+    "population": 340100000,
+    "currency": "USD",
+    "languages": [
+      "англійська"
+    ],
+    "neighbors": [
+      "Канада",
+      "Мексика"
+    ]
+  },
+  {
+    "name": "Канада",
+    "capital": "Оттава",
+    "flag": "https://flagcdn.com/w640/ca.png",
+    "description": "Канада — друга за площею країна світу, відома озерами, лісами та кленовим листком.",
+    "population": 41500000,
+    "currency": "CAD",
+    "languages": [
+      "англійська",
+      "французька"
+    ],
+    "neighbors": [
+      "США"
+    ]
+  },
+  {
+    "name": "Мексика",
+    "capital": "Мехіко",
+    "flag": "https://flagcdn.com/w640/mx.png",
+    "description": "Мексика має спадщину цивілізацій майя й ацтеків, відому кухню та різноманітну природу.",
+    "population": 131900000,
+    "currency": "MXN",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": [
+      "США"
+    ]
+  },
+  {
+    "name": "Куба",
+    "capital": "Гавана",
+    "flag": "https://flagcdn.com/w640/cu.png",
+    "description": "Куба — острівна держава Карибського басейну, відома музикою, танцями та колоніальною архітектурою.",
+    "population": 11000000,
+    "currency": "CUP",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Бразилія",
+    "capital": "Бразиліа",
+    "flag": "https://flagcdn.com/w640/br.png",
+    "description": "Бразилія — найбільша країна Південної Америки, де розташовані Амазонія та відомі карнавальні традиції.",
+    "population": 212800000,
+    "currency": "BRL",
+    "languages": [
+      "португальська"
+    ],
+    "neighbors": [
+      "Аргентина",
+      "Колумбія",
+      "Перу"
+    ]
+  },
+  {
+    "name": "Аргентина",
+    "capital": "Буенос-Айрес",
+    "flag": "https://flagcdn.com/w640/ar.png",
+    "description": "Аргентина відома танго, пампасами, Андами та льодовиками Патагонії.",
+    "population": 45900000,
+    "currency": "ARS",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": [
+      "Бразилія",
+      "Чилі"
+    ]
+  },
+  {
+    "name": "Перу",
+    "capital": "Ліма",
+    "flag": "https://flagcdn.com/w640/pe.png",
+    "description": "Перу — батьківщина спадщини інків, Анд і знаменитого археологічного комплексу Мачу-Пікчу.",
+    "population": 34200000,
+    "currency": "PEN",
+    "languages": [
+      "іспанська",
+      "кечуа",
+      "аймара"
+    ],
+    "neighbors": [
+      "Бразилія",
+      "Чилі",
+      "Колумбія"
+    ]
+  },
+  {
+    "name": "Чилі",
+    "capital": "Сантьяго",
+    "flag": "https://flagcdn.com/w640/cl.png",
+    "description": "Чилі простягається вздовж Тихого океану та відома пустелею Атакама й льодовиками Патагонії.",
+    "population": 19800000,
+    "currency": "CLP",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": [
+      "Аргентина",
+      "Перу"
+    ]
+  },
+  {
+    "name": "Колумбія",
+    "capital": "Богота",
+    "flag": "https://flagcdn.com/w640/co.png",
+    "description": "Колумбія відома кавою, карибським узбережжям, Андами та надзвичайним біорізноманіттям.",
+    "population": 52900000,
+    "currency": "COP",
+    "languages": [
+      "іспанська"
+    ],
+    "neighbors": [
+      "Бразилія",
+      "Перу"
+    ]
+  },
+  {
+    "name": "Австралія",
+    "capital": "Канберра",
+    "flag": "https://flagcdn.com/w640/au.png",
+    "description": "Австралія — країна-континент із унікальною фауною, пустелями та Великим Бар’єрним рифом.",
+    "population": 27000000,
+    "currency": "AUD",
+    "languages": [
+      "англійська"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Нова Зеландія",
+    "capital": "Веллінгтон",
+    "flag": "https://flagcdn.com/w640/nz.png",
+    "description": "Нова Зеландія відома горами, фйордами, маорійською культурою та кінематографічними краєвидами.",
+    "population": 5300000,
+    "currency": "NZD",
+    "languages": [
+      "англійська",
+      "маорі",
+      "новозеландська жестова"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Фіджі",
+    "capital": "Сува",
+    "flag": "https://flagcdn.com/w640/fj.png",
+    "description": "Фіджі — острівна держава Тихого океану з кораловими рифами та тропічними островами.",
+    "population": 930000,
+    "currency": "FJD",
+    "languages": [
+      "англійська",
+      "фіджійська",
+      "фіджійська гінді"
+    ],
+    "neighbors": []
+  },
+  {
+    "name": "Папуа Нова Гвінея",
+    "capital": "Порт-Морсбі",
+    "flag": "https://flagcdn.com/w640/pg.png",
+    "description": "Папуа Нова Гвінея вирізняється гірськими ландшафтами, тропічними лісами та великою мовною різноманітністю.",
+    "population": 10800000,
+    "currency": "PGK",
+    "languages": [
+      "англійська",
+      "ток-пісін",
+      "гінір-моту"
+    ],
+    "neighbors": []
+  }
+]

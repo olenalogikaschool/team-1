@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoQuest — Країни</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="countries.css">
+</head>
+<body class="page-countries">
+
+    <header>
+        <a class="logo" href="index.html">
+            <span class="logo-mark">🌍</span> GeoQuest
+        </a>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="countries.html" aria-current="page">Країни</a>
+            <a href="compare.html">Порівняння</a>
+            <a href="quiz.html">Вікторина</a>
+            <a href="about.html">Про проєкт</a>
+        </nav>
+    </header>
+
+    <main class="countries-main">
+
+        <section class="countries-head">
+            <h1>Досліджуй <span class="grad">країни</span></h1>
+            <p>Обери континент, знайди країну за назвою — і вирушай у подорож.</p>
+
+            <div class="search-wrap">
+                <span class="search-icon">🔍</span>
+                <input
+                    type="search"
+                    class="search-input"
+                    placeholder="Пошук країни за назвою..."
+                    aria-label="Пошук країни">
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Фільтри за континентом">
+                <button class="filter-chip is-active" type="button">Усі</button>
+                <button class="filter-chip" type="button">Європа</button>
+                <button class="filter-chip" type="button">Азія</button>
+                <button class="filter-chip" type="button">Африка</button>
+                <button class="filter-chip" type="button">Північна Америка</button>
+                <button class="filter-chip" type="button">Південна Америка</button>
+                <button class="filter-chip" type="button">Океанія</button>
+            </div>
+        </section>
+
+        <section class="continents">
+
+            <!-- ============ ЄВРОПА ============ -->
+            <details class="continent" open>
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌍</span>
+                        Європа
+                        <span class="continent-count">6</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇺🇦</div>
+                        <h3 class="country-name">Україна</h3>
+                        <p class="country-desc">Найбільша країна Європи з багатою історією, козацькою спадщиною та родючими чорноземами.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇫🇷</div>
+                        <h3 class="country-name">Франція</h3>
+                        <p class="country-desc">Країна мистецтва, моди та вишуканої кухні. Дім Ейфелевої вежі й Лувру.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇩🇪</div>
+                        <h3 class="country-name">Німеччина</h3>
+                        <p class="country-desc">Осередок інженерії, автомобілебудування та сучасної європейської історії.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇮🇹</div>
+                        <h3 class="country-name">Італія</h3>
+                        <p class="country-desc">Батьківщина Ренесансу, піци та найдавніших пам'яток античності.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇪🇸</div>
+                        <h3 class="country-name">Іспанія</h3>
+                        <p class="country-desc">Країна фламенко, сонця та архітектури Гауді. Дім Барселони й Мадрида.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇵🇱</div>
+                        <h3 class="country-name">Польща</h3>
+                        <p class="country-desc">Сусід України з багатою середньовічною спадщиною та старими містами.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+            <!-- ============ АЗІЯ ============ -->
+            <details class="continent">
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌏</span>
+                        Азія
+                        <span class="continent-count">5</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇯🇵</div>
+                        <h3 class="country-name">Японія</h3>
+                        <p class="country-desc">Країна технологій, сакур і стародавніх традицій на островах Тихого океану.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇨🇳</div>
+                        <h3 class="country-name">Китай</h3>
+                        <p class="country-desc">Найбільша за населенням країна світу з п'ятитисячолітньою історією.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇮🇳</div>
+                        <h3 class="country-name">Індія</h3>
+                        <p class="country-desc">Країна контрастів, спецій і багатобарвних фестивалів на березі Індійського океану.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇰🇷</div>
+                        <h3 class="country-name">Південна Корея</h3>
+                        <p class="country-desc">Осередок K-pop, технологій та сучасної культури на Корейському півострові.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇹🇷</div>
+                        <h3 class="country-name">Туреччина</h3>
+                        <p class="country-desc">Міст між Європою та Азією з багатою історією Османської імперії.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+            <!-- ============ АФРИКА ============ -->
+            <details class="continent">
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌍</span>
+                        Африка
+                        <span class="continent-count">5</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇪🇬</div>
+                        <h3 class="country-name">Єгипет</h3>
+                        <p class="country-desc">Країна пірамід, фараонів і давньої цивілізації на березі Нілу.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇳🇬</div>
+                        <h3 class="country-name">Нігерія</h3>
+                        <p class="country-desc">Найнаселеніша країна Африки з потужною кіноіндустрією Ноллівуд.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇿🇦</div>
+                        <h3 class="country-name">ПАР</h3>
+                        <p class="country-desc">Країна трьох столиць, сафарі та легендарного Кейптауна.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇲🇦</div>
+                        <h3 class="country-name">Марокко</h3>
+                        <p class="country-desc">Країна пустелі Сахара, старовинних медин і атлаських гір.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇰🇪</div>
+                        <h3 class="country-name">Кенія</h3>
+                        <p class="country-desc">Відома сафарі, дикою природою та найсильнішими марафонцями світу.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+            <!-- ============ ПІВНІЧНА АМЕРИКА ============ -->
+            <details class="continent">
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌎</span>
+                        Північна Америка
+                        <span class="continent-count">4</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇺🇸</div>
+                        <h3 class="country-name">США</h3>
+                        <p class="country-desc">Країна 50 штатів, хмарочосів і культурного розмаїття між океанами.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇨🇦</div>
+                        <h3 class="country-name">Канада</h3>
+                        <p class="country-desc">Друга за площею країна світу з безкрайніми озерами та кленовими лісами.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇲🇽</div>
+                        <h3 class="country-name">Мексика</h3>
+                        <p class="country-desc">Країна ацтеків, тако та стародавніх пірамід на півострові Юкатан.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇨🇺</div>
+                        <h3 class="country-name">Куба</h3>
+                        <p class="country-desc">Острів сальси, ретро-автомобілів та карибських білих пляжів.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+            <!-- ============ ПІВДЕННА АМЕРИКА ============ -->
+            <details class="continent">
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌎</span>
+                        Південна Америка
+                        <span class="continent-count">5</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇧🇷</div>
+                        <h3 class="country-name">Бразилія</h3>
+                        <p class="country-desc">Найбільша країна Південної Америки з легендарною Амазонією та карнавалом.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇦🇷</div>
+                        <h3 class="country-name">Аргентина</h3>
+                        <p class="country-desc">Країна танго, пампи та патагонських льодовиків на краю світу.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇵🇪</div>
+                        <h3 class="country-name">Перу</h3>
+                        <p class="country-desc">Дім Мачу-Пікчу, спадщини інків та високогірних Анд.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇨🇱</div>
+                        <h3 class="country-name">Чилі</h3>
+                        <p class="country-desc">Найдовша країна світу з пустелею Атакама та льодовиками Патагонії.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇨🇴</div>
+                        <h3 class="country-name">Колумбія</h3>
+                        <p class="country-desc">Країна кави, карнавалів і неймовірного біорізноманіття.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+            <!-- ============ ОКЕАНІЯ ============ -->
+            <details class="continent">
+                <summary class="continent-head">
+                    <span class="continent-title">
+                        <span class="continent-emoji">🌊</span>
+                        Океанія
+                        <span class="continent-count">4</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </summary>
+                <div class="country-grid">
+
+                    <article class="country-card">
+                        <div class="country-flag">🇦🇺</div>
+                        <h3 class="country-name">Австралія</h3>
+                        <p class="country-desc">Континент-країна з кенгуру, коалами та Великим бар'єрним рифом.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇳🇿</div>
+                        <h3 class="country-name">Нова Зеландія</h3>
+                        <p class="country-desc">Країна гір, фйордів і маорійської культури. Дім «Хоббітона».</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇫🇯</div>
+                        <h3 class="country-name">Фіджі</h3>
+                        <p class="country-desc">Острівна держава з кораловими рифами та бірюзовим Тихим океаном.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                    <article class="country-card">
+                        <div class="country-flag">🇵🇬</div>
+                        <h3 class="country-name">Папуа Нова Гвінея</h3>
+                        <p class="country-desc">Країна понад 800 мов і унікальної фауни на острові Нова Гвінея.</p>
+                        <a class="country-btn" href="#">Дослідити <span>→</span></a>
+                    </article>
+
+                </div>
+            </details>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h4>© 2026 GeoQuest. Подорожуй, досліджуй, пізнавай.</h4>
+    </footer>
+
+</body>
+</html>
