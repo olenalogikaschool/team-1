@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff5f5, #fce4ec);
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #b8324b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+section h2 {
+    color: #b8324b;
+    margin-bottom: 20px;
+}
+
+.intro {
+    text-align: center;
+}
+
+.flag {
+    width: 220px;
+    max-width: 100%;
+    margin: 15px auto 20px;
+    display: block;
+    border-radius: 5px;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.info-card {
+    background: #fff3f5;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.info-card b {
+    color: #b8324b;
+}
+
+.info-card p {
+    margin-top: 7px;
+}
+
+.note {
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.fact-card {
+    background: #fff3f5;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.fact-card span {
+    font-size: 30px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    main {
+        margin: 15px auto;
+    }
+}
+
