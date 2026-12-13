@@ -1,0 +1,306 @@
+/* =====================================================
+   СТОРІНКА ПОРІВНЯННЯ (compare.css)
+   ===================================================== */
+
+   .compare-main {
+    padding-top: 74px;
+    min-height: 100vh;
+    background: var(--gray-50);
+    padding-bottom: 80px;
+  }
+  
+  .compare-header {
+    background: var(--gradient-hero);
+    color: #fff;
+    padding: 60px 0 80px;
+    text-align: center;
+  }
+  
+  .compare-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+  
+  .compare-header p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .compare-section {
+    margin-top: -40px;
+    position: relative;
+    z-index: 5;
+  }
+  
+  /* Блок вибору країн */
+  .selectors-wrapper {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 20px;
+    align-items: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  
+  body[data-theme="dark"] .selectors-wrapper {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  
+  .select-box label {
+    display: block;
+    font-weight: 700;
+    color: var(--navy-900);
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  
+  body[data-theme="dark"] .select-box label {
+    color: #f1f5f9;
+  }
+  
+  .country-select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 2px solid var(--gray-100);
+    background: var(--gray-50);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: var(--transition);
+    color: var(--text-dark);
+  }
+  
+  body[data-theme="dark"] .country-select {
+    background: #0f172a;
+    border-color: #334155;
+    color: #f1f5f9;
+  }
+  
+  .country-select:focus {
+    border-color: var(--blue-500);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+  }
+  
+  body[data-theme="dark"] .country-select:focus {
+    background: #0f172a;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.3);
+  }
+  
+  .vs-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 24px;
+    box-shadow: var(--shadow-glow);
+  }
+  
+  /* Кнопка "Порівняти" */
+  .action-box {
+    text-align: center;
+    margin: 30px 0 40px;
+  }
+  
+  .action-box .btn {
+    padding: 16px 40px;
+    font-size: 16px;
+  }
+  
+  .action-box .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  
+  /* =====================================================
+     ТАБЛИЦЯ РЕЗУЛЬТАТІВ
+     ===================================================== */
+  .compare-results {
+    animation: fadeInUp 0.5s ease both;
+  }
+  
+  .comparison-table {
+    background: #fff;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    border-collapse: collapse;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+  }
+  
+  .comparison-table th, .comparison-table td {
+    padding: 20px 16px; /* Трохи збільшили відступи для кращого вигляду */
+    text-align: center;
+    border-bottom: 1px solid var(--gray-100);
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .comparison-table th {
+    background: var(--gray-50);
+    font-weight: 700;
+    color: var(--navy-900);
+  }
+  
+  .comparison-table td:first-child {
+    font-weight: 600;
+    color: var(--gray-500);
+    text-align: left;
+    padding-left: 30px;
+  }
+  
+  .comparison-table td {
+    color: var(--text-dark);
+  }
+  
+  /* =====================================================
+     ЖОРСТКЕ ВИПРАВЛЕННЯ ДЛЯ ТЕМНОЇ ТЕМИ
+     ===================================================== */
+  body[data-theme="dark"] .comparison-table {
+    background: #1e293b !important; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  body[data-theme="dark"] .comparison-table td,
+  body[data-theme="dark"] .comparison-table td:first-child {
+    color: #f1f5f9 !important; 
+    border-bottom: 1px solid #334155 !important; 
+  }
+  
+  body[data-theme="dark"] .comparison-table th {
+    background: #0f172a !important; 
+    color: #ffffff !important;
+    border-bottom: 2px solid #334155 !important;
+  }
+  
+  /* =====================================================
+     АДАПТИВНІСТЬ
+     ===================================================== */
+  @media (max-width: 768px) {
+    .selectors-wrapper {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+    .vs-icon {
+      margin: 0 auto;
+      transform: rotate(90deg);
+    }
+    .comparison-table td:first-child {
+      padding-left: 16px;
+    }
+    .comparison-table th, .comparison-table td {
+      padding: 12px 8px;
+      font-size: 14px;
+    }
+  }
+  
+  /* =====================================================
+     ФУТЕР
+     ===================================================== */
+  .site-footer {
+    background: var(--navy-900);
+    color: rgba(255, 255, 255, 0.75);
+    padding: 60px 0 0;
+    margin-top: 60px;
+  }
+  
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 50px;
+  }
+  
+  .footer-brand .logo {
+    margin-bottom: 18px;
+    display: inline-flex;
+  }
+  
+  .footer-brand p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    max-width: 340px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .footer-links h4 {
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  
+  .footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .footer-links a {
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.65);
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    color: #38bdf8;
+    transform: translateX(4px);
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 22px 0;
+  }
+  
+  .footer-bottom-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.5);
+    flex-wrap: wrap;
+  }
+  
+  .made-with i {
+    color: #ef4444;
+    animation: heartBeat 1.4s ease infinite;
+  }
+  
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  
+  @media (max-width: 768px) {
+    .footer-inner {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    .footer-bottom-inner {
+      flex-direction: column;
+      text-align: center;
+    }
+  }

@@ -1,0 +1,414 @@
+/* =====================================================
+   СТОРІНКА ВІКТОРИНИ (quiz.css)
+   ===================================================== */
+
+   .quiz-main {
+    padding-top: 74px;
+    min-height: 100vh;
+    background: var(--gray-50);
+    padding-bottom: 80px;
+  }
+  
+  .quiz-header {
+    background: var(--gradient-hero);
+    color: #fff;
+    padding: 60px 0 80px;
+    text-align: center;
+  }
+  
+  .quiz-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+  
+  .quiz-header p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .quiz-section {
+    margin-top: -40px;
+    position: relative;
+    z-index: 5;
+  }
+  
+  .quiz-card, .quiz-result-card {
+    background: #fff;
+    border-radius: var(--radius-xl);
+    padding: clamp(24px, 4vw, 40px);
+    box-shadow: var(--shadow-lg);
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid rgba(15, 23, 42, 0.04);
+  }
+  
+  .quiz-result-card {
+    animation: fadeInUp 0.5s ease both;
+  }
+  
+  /* =====================================================
+     ПАНЕЛЬ СТАТИСТИКИ (ВИПРАВЛЕНА)
+     ===================================================== */
+  .quiz-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    background: var(--gray-50);
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--gray-100);
+  }
+  
+  /* Загальний стиль для підписів */
+  .quiz-progress span, 
+  .quiz-score span, 
+  .quiz-streak span, 
+  .quiz-best span {
+    color: var(--gray-500) !important;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Підписи в темній темі */
+  body[data-theme="dark"] .quiz-progress span, 
+  body[data-theme="dark"] .quiz-score span, 
+  body[data-theme="dark"] .quiz-streak span, 
+  body[data-theme="dark"] .quiz-best span {
+    color: #94a3b8 !important;
+  }
+  
+  /* Цифри та значення */
+  .quiz-progress b, 
+  .quiz-score b, 
+  .quiz-streak b, 
+  .quiz-best b {
+    color: var(--text-dark) !important;
+    font-size: 14px;
+    font-weight: 800;
+  }
+  
+  /* Цифри в темній темі */
+  body[data-theme="dark"] .quiz-progress b, 
+  body[data-theme="dark"] .quiz-score b, 
+  body[data-theme="dark"] .quiz-streak b, 
+  body[data-theme="dark"] .quiz-best b {
+    color: #ffffff !important;
+  }
+  
+  /* Блок "Бали" (бейдж) */
+  .quiz-score {
+    background: var(--gray-100);
+    padding: 4px 12px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  body[data-theme="dark"] .quiz-score {
+    background: #1e293b;
+  }
+  
+  /* Іконки вогню та корони */
+  .quiz-streak i, .quiz-best i { 
+    font-size: 14px; 
+  }
+  .quiz-streak i { color: #f97316; }
+  .quiz-best i { color: #f59e0b; }
+  
+  /* =====================================================
+     ПРАПОР ТА ВАРІАНТИ ВІДПОВІДЕЙ
+     ===================================================== */
+  .quiz-flag-wrap {
+    margin-bottom: 30px;
+  }
+  
+  .flag-placeholder {
+    width: 100%;
+    max-width: 400px;
+    height: 240px;
+    margin: 0 auto;
+    background: var(--gray-100);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    color: var(--gray-300);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .flag-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+  }
+  
+  .quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .quiz-option {
+    padding: 16px;
+    background: var(--gray-50);
+    border: 2px solid var(--gray-100);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy-900);
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  
+  body[data-theme="dark"] .quiz-option {
+    background: #0f172a;
+    border-color: #334155;
+    color: #f1f5f9;
+  }
+  
+  .quiz-option:hover:not(:disabled) {
+    border-color: var(--blue-500);
+    background: #fff;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  
+  body[data-theme="dark"] .quiz-option:hover:not(:disabled) {
+    background: #334155;
+  }
+  
+  .quiz-option:disabled {
+    cursor: not-allowed;
+  }
+  
+  /* ПРАВИЛЬНА ВІДПОВІДЬ (ЗЕЛЕНА) */
+  .quiz-option.correct {
+    background: rgba(34, 197, 94, 0.2) !important;
+    border-color: #22c55e !important;
+    color: #15803d !important;
+  }
+  
+  body[data-theme="dark"] .quiz-option.correct {
+    background: rgba(34, 197, 94, 0.15) !important;
+    color: #4ade80 !important;
+  }
+  
+  /* НЕПРАВИЛЬНА ВІДПОВІДЬ (ЧЕРВОНА) */
+  .quiz-option.wrong {
+    background: rgba(239, 68, 68, 0.2) !important;
+    border-color: #ef4444 !important;
+    color: #b91c1c !important;
+  }
+  
+  body[data-theme="dark"] .quiz-option.wrong {
+    background: rgba(239, 68, 68, 0.15) !important;
+    color: #f87171 !important;
+  }
+  
+  /* Повідомлення (Правильно/Неправильно) */
+  .quiz-message {
+    min-height: 28px;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .quiz-message.success {
+    color: #16a34a;
+  }
+  
+  .quiz-message.error {
+    color: #dc2626;
+  }
+  
+  .quiz-next-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  /* =====================================================
+     ЕКРАН РЕЗУЛЬТАТІВ
+     ===================================================== */
+  .result-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+  }
+  
+  /* Заголовок "Вітаємо!" */
+  .quiz-result-card h2 {
+    font-size: 2.2rem;
+    color: var(--navy-900) !important;
+    margin-bottom: 12px;
+  }
+  
+  body[data-theme="dark"] .quiz-result-card h2 {
+    color: #ffffff !important;
+  }
+  
+  /* Текст результату ("Твій результат: 2 з 10") */
+  .quiz-result-card p {
+    font-size: 1.1rem;
+    color: var(--gray-700) !important;
+    margin-bottom: 15px;
+  }
+  
+  body[data-theme="dark"] .quiz-result-card p {
+    color: #cbd5e1 !important;
+  }
+  
+  /* Цифри результату (2, 10, 4) */
+  .quiz-result-card b {
+    color: var(--blue-600) !important;
+    font-size: 1.4rem;
+  }
+  
+  body[data-theme="dark"] .quiz-result-card b {
+    color: #60a5fa !important;
+  }
+  
+  /* Іконка корони в результатах */
+  .quiz-result-card i.fa-crown {
+    color: #f59e0b !important;
+  }
+  
+  /* =====================================================
+     ТЕМНА ТЕМА (ВИПРАВЛЕННЯ ФОНУ)
+     ===================================================== */
+  body[data-theme="dark"] .quiz-card,
+  body[data-theme="dark"] .quiz-result-card {
+    background: #1e293b !important;
+    border-color: #334155;
+  }
+  
+  /* =====================================================
+     АДАПТИВНІСТЬ
+     ===================================================== */
+  @media (max-width: 600px) {
+    .quiz-options {
+      grid-template-columns: 1fr;
+    }
+    .flag-placeholder {
+      height: 180px;
+    }
+    .quiz-top {
+      justify-content: center;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px;
+    }
+    .quiz-progress span, 
+    .quiz-score span, 
+    .quiz-streak span, 
+    .quiz-best span {
+      font-size: 11px;
+    }
+  }
+  
+  /* =====================================================
+     ФУТЕР
+     ===================================================== */
+  .site-footer {
+    background: var(--navy-900);
+    color: rgba(255, 255, 255, 0.75);
+    padding: 60px 0 0;
+    margin-top: 60px;
+  }
+  
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 50px;
+  }
+  
+  .footer-brand .logo {
+    margin-bottom: 18px;
+    display: inline-flex;
+  }
+  
+  .footer-brand p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    max-width: 340px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .footer-links h4 {
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  
+  .footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .footer-links a {
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.65);
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    color: #38bdf8;
+    transform: translateX(4px);
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 22px 0;
+  }
+  
+  .footer-bottom-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.5);
+    flex-wrap: wrap;
+  }
+  
+  .made-with i {
+    color: #ef4444;
+    animation: heartBeat 1.4s ease infinite;
+  }
+  
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  
+  @media (max-width: 768px) {
+    .footer-inner {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    .footer-bottom-inner {
+      flex-direction: column;
+      text-align: center;
+    }
+  }

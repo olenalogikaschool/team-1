@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Порівняння країн — GeoQuest</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="compare.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌍</span>
+        <span class="logo-text">Geo<span>Quest</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-translate="nav_home">Головна</a></li>
+          <li><a href="countries.html" class="nav-link" data-translate="nav_countries">Усі країни</a></li>
+          <li><a href="compare.html" class="nav-link active" data-translate="nav_compare">Порівняння</a></li>
+          <li><a href="quiz.html" class="nav-link" data-translate="nav_quiz">Вікторина</a></li>
+          <li><a href="about.html" class="nav-link" data-translate="nav_about">Про проєкт</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Змінити тему">🌙</button>
+        <button id="langToggle" class="icon-btn" title="Змінити мову">EN</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="compare-main">
+    <section class="compare-header">
+      <div class="container">
+        <h1 data-translate="compare_title">Порівняння країн</h1>
+        <p data-translate="compare_subtitle">Оберіть дві країни, щоб побачити різницю</p>
+      </div>
+    </section>
+
+    <section class="compare-section">
+      <div class="container">
+        
+        <div class="selectors-wrapper">
+          <div class="select-box">
+            <label data-translate="compare_select1_label">Перша країна</label>
+            <select id="country1Select" class="country-select">
+              <option value="" data-translate="compare_select1">-- Оберіть країну --</option>
+            </select>
+          </div>
+
+          <div class="vs-icon"><i class="fa-solid fa-code-compare"></i></div>
+
+          <div class="select-box">
+            <label data-translate="compare_select2_label">Друга країна</label>
+            <select id="country2Select" class="country-select">
+              <option value="" data-translate="compare_select2">-- Оберіть країну --</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="action-box">
+          <button id="compareBtn" class="btn btn-primary" disabled data-translate="compare_btn">
+            <i class="fa-solid fa-scale-balanced"></i> Порівняти
+          </button>
+        </div>
+
+        <div id="compareResults" class="compare-results"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🌍</span>
+          <span class="logo-text">Geo<span>Quest</span></span>
+        </a>
+        <p data-translate="footer_desc">Інтерактивний географічний сервіс для дослідження країн світу, порівняння держав та перевірки знань.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-translate="footer_nav">Навігація</h4>
+        <ul>
+          <li><a href="index.html" data-translate="nav_home">Головна</a></li>
+          <li><a href="countries.html" data-translate="nav_countries">Усі країни</a></li>
+          <li><a href="compare.html" data-translate="nav_compare">Порівняння</a></li>
+          <li><a href="quiz.html" data-translate="nav_quiz">Вікторина</a></li>
+          <li><a href="about.html" data-translate="nav_about">Про проєкт</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-translate="footer_data">Дані</h4>
+        <ul>
+          <li><a href="https://restcountries.com" target="_blank" rel="noopener">REST Countries API</a></li>
+          <li><a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a></li>
+          <li><a href="https://fontawesome.com" target="_blank" rel="noopener">Font Awesome</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-translate="footer_copy">© 2026 GeoQuest — відкривай світ без кордонів</p>
+        <p class="made-with" data-translate="footer_made">Зроблено з ❤️ командою GeoQuest</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

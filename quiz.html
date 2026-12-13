@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вікторина — GeoQuest</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌍</span>
+        <span class="logo-text">Geo<span>Quest</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-translate="nav_home">Головна</a></li>
+          <li><a href="countries.html" class="nav-link" data-translate="nav_countries">Усі країни</a></li>
+          <li><a href="compare.html" class="nav-link" data-translate="nav_compare">Порівняння</a></li>
+          <li><a href="quiz.html" class="nav-link active" data-translate="nav_quiz">Вікторина</a></li>
+          <li><a href="about.html" class="nav-link" data-translate="nav_about">Про проєкт</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Змінити тему">🌙</button>
+        <button id="langToggle" class="icon-btn" title="Змінити мову">EN</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="quiz-main">
+    <section class="quiz-header">
+      <div class="container">
+        <h1 data-translate="quiz_title">Вгадай прапор</h1>
+        <p data-translate="quiz_subtitle">Перевір свої знання географії</p>
+      </div>
+    </section>
+
+    <section class="quiz-section">
+      <div class="container">
+        
+        <!-- Блок гри -->
+        <div class="quiz-card" id="quizCard">
+          
+          <!-- Оновлений блок з серією та рекордом -->
+          <div class="quiz-top">
+            <div class="quiz-progress">
+              <span data-translate="quiz_question">Питання</span> <b id="quizCurrent">1</b> <span data-translate="quiz_of">з</span> <b id="quizTotal">10</b>
+            </div>
+            <div class="quiz-score">
+              <span data-translate="quiz_score">Бали:</span> <b id="quizScore">0</b>
+            </div>
+            <div class="quiz-streak">
+              <i class="fa-solid fa-fire"></i> <span data-translate="quiz_streak">Серія:</span> <b id="quizStreak">0</b>
+            </div>
+            <div class="quiz-best">
+              <i class="fa-solid fa-crown"></i> <span data-translate="quiz_best">Рекорд:</span> <b id="quizBest">0</b>
+            </div>
+          </div>
+
+          <div class="quiz-flag-wrap">
+            <div class="flag-placeholder" id="quizFlag">🚩</div>
+          </div>
+
+          <div class="quiz-options" id="quizOptions">
+            <!-- JS заповнить цей блок -->
+          </div>
+
+          <div class="quiz-message" id="quizMessage"></div>
+
+          <button class="btn btn-primary quiz-next-btn" id="quizNextBtn" style="display: none;" data-translate="quiz_next">
+            Наступне питання <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </div>
+
+        <!-- Блок результатів -->
+        <div class="quiz-result-card" id="quizResultCard" style="display: none;">
+          <div class="result-icon">🏆</div>
+          <h2 data-translate="quiz_congrats">Вітаємо!</h2>
+          <p><span data-translate="quiz_result">Твій результат:</span> <b id="finalScore">0</b> <span data-translate="quiz_of">з</span> <b id="finalTotal">10</b></p>
+          <p style="margin-top: 10px; font-size: 1rem; color: #94a3b8;">
+            <i class="fa-solid fa-crown" style="color: #f59e0b;"></i> 
+            <span data-translate="quiz_best_result">Твій рекорд:</span> <b id="finalBest">0</b>
+          </p>
+          <button class="btn btn-primary" id="quizRestartBtn" style="margin-top: 20px;" data-translate="quiz_restart">
+            <i class="fa-solid fa-rotate-right"></i> Грати ще раз
+          </button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🌍</span>
+          <span class="logo-text">Geo<span>Quest</span></span>
+        </a>
+        <p data-translate="footer_desc">Інтерактивний географічний сервіс для дослідження країн світу, порівняння держав та перевірки знань.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-translate="footer_nav">Навігація</h4>
+        <ul>
+          <li><a href="index.html" data-translate="nav_home">Головна</a></li>
+          <li><a href="countries.html" data-translate="nav_countries">Усі країни</a></li>
+          <li><a href="compare.html" data-translate="nav_compare">Порівняння</a></li>
+          <li><a href="quiz.html" data-translate="nav_quiz">Вікторина</a></li>
+          <li><a href="about.html" data-translate="nav_about">Про проєкт</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-translate="footer_data">Дані</h4>
+        <ul>
+          <li><a href="https://restcountries.com" target="_blank" rel="noopener">REST Countries API</a></li>
+          <li><a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a></li>
+          <li><a href="https://fontawesome.com" target="_blank" rel="noopener">Font Awesome</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-translate="footer_copy">© 2026 GeoQuest — відкривай світ без кордонів</p>
+        <p class="made-with" data-translate="footer_made">Зроблено з ❤️ командою GeoQuest</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
