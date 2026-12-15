@@ -1,0 +1,364 @@
+/* =====================================================
+   СТОРІНКА ВІКТОРИНИ (quiz.css)
+   Тільки вікторина. Спільне — у style.css.
+   ===================================================== */
+
+.quiz-main {
+  padding-top: 74px;
+  min-height: 100vh;
+  background: var(--gray-50);
+  padding-bottom: 80px;
+}
+
+/* ============ ХЕДЕР ============ */
+.quiz-header {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(-45deg, #0a1631 0%, #142a5c 25%, #1e40af 50%, #2563eb 75%, #0a1631 100%);
+  background-size: 300% 300%;
+  animation: quizHeaderFlow 14s ease infinite;
+  color: #fff;
+  padding: 60px 0 80px;
+  text-align: center;
+}
+.quiz-header::before {
+  content: "🌍"; position: absolute; font-size: 160px; opacity: 0.06;
+  top: 10%; left: 8%; animation: floatBg 6s ease-in-out infinite; pointer-events: none;
+}
+.quiz-header::after {
+  content: "🧭"; position: absolute; font-size: 120px; opacity: 0.06;
+  bottom: 10%; right: 12%; animation: floatBg 8s ease-in-out infinite reverse; pointer-events: none;
+}
+@keyframes quizHeaderFlow {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes floatBg {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-25px) rotate(8deg); }
+}
+.quiz-header h1 {
+  position: relative; z-index: 1;
+  font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; margin-bottom: 12px;
+  animation: titleSlideIn 0.6s ease both;
+}
+.quiz-header p {
+  position: relative; z-index: 1;
+  font-size: 1.1rem; color: rgba(255, 255, 255, 0.8);
+  animation: titleSlideIn 0.6s ease 0.15s both;
+}
+
+.quiz-section { margin-top: -40px; position: relative; z-index: 5; }
+
+/* ============ КАРТКА КВІЗУ ============ */
+.quiz-card {
+  position: relative; background: #fff;
+  border-radius: var(--radius-xl);
+  padding: clamp(24px, 4vw, 40px);
+  box-shadow: var(--shadow-lg);
+  max-width: 700px; margin: 0 auto;
+  text-align: center; border: none;
+  animation: quizCardEnter 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both,
+             cardGlow 3s ease-in-out 0.7s infinite;
+}
+@keyframes quizCardEnter {
+  from { opacity: 0; transform: translateY(40px) scale(0.92); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes cardGlow {
+  0%, 100% { box-shadow: var(--shadow-lg), 0 0 60px rgba(56, 189, 248, 0.15); }
+  50%      { box-shadow: var(--shadow-lg), 0 0 80px rgba(56, 189, 248, 0.4); }
+}
+
+/* ============ КАРТКА РЕЗУЛЬТАТІВ ============ */
+.quiz-result-card {
+  position: relative; overflow: hidden;
+  background: #fff; border-radius: var(--radius-xl);
+  padding: clamp(24px, 4vw, 40px);
+  box-shadow: var(--shadow-lg); max-width: 700px; margin: 0 auto;
+  text-align: center; border: none;
+  animation: resultCardEnter 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes resultCardEnter {
+  0%   { opacity: 0; transform: translateY(40px) scale(0.85) rotate(-2deg); }
+  60%  { transform: translateY(-6px) scale(1.03) rotate(1deg); }
+  100% { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+}
+.quiz-result-card::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(circle at 15% 25%, #f59e0b 4px, transparent 5px),
+    radial-gradient(circle at 85% 30%, #3b82f6 4px, transparent 5px),
+    radial-gradient(circle at 25% 75%, #ef4444 4px, transparent 5px),
+    radial-gradient(circle at 75% 70%, #22c55e 4px, transparent 5px),
+    radial-gradient(circle at 45% 15%, #8b5cf6 4px, transparent 5px),
+    radial-gradient(circle at 60% 85%, #06b6d4 4px, transparent 5px),
+    radial-gradient(circle at 10% 55%, #f97316 4px, transparent 5px),
+    radial-gradient(circle at 90% 55%, #ec4899 4px, transparent 5px);
+  animation: sparkleFade 2.5s ease-out forwards;
+  opacity: 0;
+}
+@keyframes sparkleFade {
+  0%   { opacity: 0; transform: scale(0.6); }
+  40%  { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.3); }
+}
+
+/* ============ ПАНЕЛЬ СТАТИСТИКИ ============ */
+.quiz-top {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  justify-content: space-between; align-items: center;
+  margin-bottom: 24px; background: var(--gray-50);
+  padding: 10px 16px; border-radius: 10px; border: none;
+}
+.quiz-progress span, .quiz-score span, .quiz-streak span, .quiz-best span {
+  color: var(--gray-500) !important; font-weight: 600; font-size: 12px;
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+body[data-theme="dark"] .quiz-progress span,
+body[data-theme="dark"] .quiz-score span,
+body[data-theme="dark"] .quiz-streak span,
+body[data-theme="dark"] .quiz-best span { color: #94a3b8 !important; }
+
+.quiz-progress b, .quiz-score b, .quiz-streak b, .quiz-best b {
+  color: var(--text-dark) !important; font-size: 14px; font-weight: 800;
+  display: inline-block;
+}
+body[data-theme="dark"] .quiz-progress b,
+body[data-theme="dark"] .quiz-score b,
+body[data-theme="dark"] .quiz-streak b,
+body[data-theme="dark"] .quiz-best b { color: #ffffff !important; }
+
+.quiz-score {
+  background: var(--gray-100); padding: 4px 12px; border-radius: 999px;
+  display: flex; align-items: center; gap: 4px; transition: transform 0.3s ease;
+}
+.quiz-score:hover { transform: scale(1.05); }
+body[data-theme="dark"] .quiz-score { background: #1e293b; }
+
+.quiz-streak i, .quiz-best i { font-size: 14px; }
+.quiz-streak i {
+  color: #f97316;
+  animation: fireFlicker 1.5s ease-in-out infinite, fireGlow 2s ease-in-out infinite;
+}
+@keyframes fireFlicker {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25%      { transform: scale(1.18) rotate(-6deg); }
+  75%      { transform: scale(1.12) rotate(6deg); }
+}
+@keyframes fireGlow {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(249, 115, 22, 0.6)); }
+  50%      { filter: drop-shadow(0 0 12px rgba(249, 115, 22, 1)); }
+}
+.quiz-best i { color: #f59e0b; animation: crownShine 3s ease-in-out infinite; }
+@keyframes crownShine {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(245, 158, 11, 0.5)); }
+  50%      { filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.95)); }
+}
+
+/* ============ ПРАПОР ============ */
+.quiz-flag-wrap { margin-bottom: 30px; }
+.flag-placeholder {
+  width: 100%; max-width: 400px; height: 240px; margin: 0 auto;
+  background: var(--gray-100); border-radius: var(--radius-lg);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 80px; color: var(--gray-300); overflow: hidden;
+  box-shadow: var(--shadow-sm); transition: transform 0.4s ease;
+  animation: flagBoxEnter 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both,
+             flagBoxGlow 3s ease-in-out 0.6s infinite;
+}
+@keyframes flagBoxEnter {
+  from { opacity: 0; transform: scale(0.7) rotateY(-30deg); }
+  to   { opacity: 1; transform: scale(1) rotateY(0deg); }
+}
+@keyframes flagBoxGlow {
+  0%, 100% { box-shadow: var(--shadow-sm), 0 0 20px rgba(56, 189, 248, 0.15); }
+  50%      { box-shadow: var(--shadow-sm), 0 0 40px rgba(56, 189, 248, 0.45); }
+}
+.flag-placeholder:hover { transform: scale(1.02); }
+.flag-placeholder img {
+  width: 100%; height: 100%; object-fit: contain; padding: 10px;
+  animation: flagReveal 0.5s ease both;
+}
+@keyframes flagReveal {
+  from { opacity: 0; transform: scale(0.9) rotate(-3deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+/* ============ ВАРІАНТИ ============ */
+.quiz-options {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; margin-bottom: 30px;
+}
+.quiz-option {
+  position: relative; overflow: hidden;
+  padding: 16px; background: var(--gray-50);
+  border: 2px solid var(--gray-100); border-radius: var(--radius-md);
+  font-family: inherit; font-size: 16px; font-weight: 600;
+  color: var(--navy-900); cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              border-color 0.3s ease, background 0.3s ease,
+              box-shadow 0.3s ease, opacity 0.3s ease, filter 0.3s ease;
+  animation: optionSlideIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes optionSlideIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.9); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.quiz-option:nth-child(1) { animation-delay: 0.05s; }
+.quiz-option:nth-child(2) { animation-delay: 0.12s; }
+.quiz-option:nth-child(3) { animation-delay: 0.19s; }
+.quiz-option:nth-child(4) { animation-delay: 0.26s; }
+
+.quiz-option::before {
+  content: ""; position: absolute; top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.22), transparent);
+  transition: left 0.55s ease; pointer-events: none;
+}
+body[data-theme="dark"] .quiz-option {
+  background: #0f172a; border-color: #334155; color: #f1f5f9;
+}
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--blue-500); background: #fff;
+  transform: translateY(-4px) scale(1.03); box-shadow: var(--shadow-md);
+}
+.quiz-option:hover:not(:disabled)::before { left: 100%; }
+body[data-theme="dark"] .quiz-option:hover:not(:disabled) { background: #334155; }
+.quiz-option:disabled { cursor: not-allowed; }
+.quiz-option:disabled:not(.correct):not(.wrong) { opacity: 0.45; filter: grayscale(0.4); }
+
+.quiz-option.correct {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.2), rgba(34, 197, 94, 0.08)) !important;
+  border-color: #22c55e !important; color: #15803d !important;
+  animation: correctPulse 0.6s ease, correctGlow 1.5s ease-in-out infinite !important;
+}
+@keyframes correctPulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.08); box-shadow: 0 0 25px rgba(34, 197, 94, 0.6); }
+  100% { transform: scale(1); }
+}
+@keyframes correctGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.4); }
+  50%      { box-shadow: 0 0 40px rgba(34, 197, 94, 0.75); }
+}
+body[data-theme="dark"] .quiz-option.correct {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.2), rgba(34, 197, 94, 0.05)) !important;
+  color: #4ade80 !important;
+}
+.quiz-option.correct::after {
+  content: "✓"; position: absolute; top: 6px; right: 10px;
+  color: #16a34a; font-size: 16px; font-weight: 900;
+  animation: checkIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes checkIn {
+  from { opacity: 0; transform: scale(0) rotate(-45deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+.quiz-option.wrong {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(239, 68, 68, 0.08)) !important;
+  border-color: #ef4444 !important; color: #b91c1c !important;
+  animation: wrongShake 0.5s ease !important;
+}
+@keyframes wrongShake {
+  0%, 100% { transform: translateX(0); }
+  20%      { transform: translateX(-8px) rotate(-1deg); }
+  40%      { transform: translateX(8px) rotate(1deg); }
+  60%      { transform: translateX(-6px) rotate(-0.5deg); }
+  80%      { transform: translateX(6px) rotate(0.5deg); }
+}
+body[data-theme="dark"] .quiz-option.wrong {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(239, 68, 68, 0.05)) !important;
+  color: #f87171 !important;
+}
+.quiz-option.wrong::after {
+  content: "✕"; position: absolute; top: 6px; right: 10px;
+  color: #dc2626; font-size: 16px; font-weight: 900;
+  animation: checkIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* ============ ПОВІДОМЛЕННЯ ============ */
+.quiz-message {
+  min-height: 28px; font-weight: 700; font-size: 16px; margin-bottom: 20px;
+}
+.quiz-message.success {
+  color: #16a34a;
+  animation: messageSlideIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.quiz-message.error {
+  color: #dc2626;
+  animation: messageSlideIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes messageSlideIn {
+  from { opacity: 0; transform: translateY(-14px) scale(0.85); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.quiz-next-btn {
+  width: 100%; justify-content: center;
+  animation: nextButtonBounce 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes nextButtonBounce {
+  from { opacity: 0; transform: translateY(20px) scale(0.85); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ============ ЕКРАН РЕЗУЛЬТАТІВ ============ */
+.result-icon {
+  font-size: 80px; margin-bottom: 20px; display: inline-block;
+  animation: trophyBounce 1s cubic-bezier(0.34, 1.56, 0.64, 1) both,
+             trophyGlow 2s ease-in-out 1s infinite;
+}
+@keyframes trophyBounce {
+  0%   { opacity: 0; transform: scale(0.3) rotate(-20deg); }
+  60%  { transform: scale(1.15) rotate(8deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes trophyGlow {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.5)); }
+  50%      { filter: drop-shadow(0 0 25px rgba(245, 158, 11, 0.95)); }
+}
+.quiz-result-card h2 {
+  font-size: 2.2rem; color: var(--navy-900) !important;
+  margin-bottom: 12px; animation: titleSlideIn 0.6s ease 0.3s both;
+}
+body[data-theme="dark"] .quiz-result-card h2 { color: #ffffff !important; }
+.quiz-result-card p {
+  font-size: 1.1rem; color: var(--gray-700) !important;
+  margin-bottom: 15px; animation: titleSlideIn 0.6s ease 0.4s both;
+}
+body[data-theme="dark"] .quiz-result-card p { color: #cbd5e1 !important; }
+.quiz-result-card b { color: var(--blue-600) !important; font-size: 1.4rem; }
+body[data-theme="dark"] .quiz-result-card b { color: #60a5fa !important; }
+.quiz-result-card i.fa-crown { color: #f59e0b !important; animation: crownShine 3s ease-in-out infinite; }
+
+/* ============ ТЕМНА ТЕМА ============ */
+body[data-theme="dark"] .quiz-card,
+body[data-theme="dark"] .quiz-result-card {
+  background: #1e293b !important; border-color: #334155;
+}
+body[data-theme="dark"] .quiz-top { background: #0f172a; }
+
+/* ============ АДАПТИВНІСТЬ ============ */
+@media (max-width: 600px) {
+  .quiz-options { grid-template-columns: 1fr; }
+  .flag-placeholder { height: 180px; }
+  .quiz-top {
+    justify-content: center; flex-direction: row; flex-wrap: wrap;
+    gap: 8px; padding: 12px;
+  }
+  .quiz-progress span, .quiz-score span, .quiz-streak span, .quiz-best span { font-size: 11px; }
+  .quiz-header::before { font-size: 100px; }
+  .quiz-header::after  { font-size: 70px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quiz-header, .quiz-header::before, .quiz-header::after,
+  .quiz-card, .quiz-result-card, .quiz-result-card::after,
+  .flag-placeholder, .flag-placeholder img,
+  .result-icon, .quiz-streak i, .quiz-best i {
+    animation: none !important;
+  }
+}
